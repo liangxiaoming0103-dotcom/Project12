@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../buildMultiTargeting/COMP3920_G3_Project10.props" />
-</Project>
