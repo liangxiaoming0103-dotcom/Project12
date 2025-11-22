@@ -1,0 +1,90 @@
+@page
+@model COMP3920_G3_Project10.Pages.CoursesModel
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<h1 class="text-center" style="margin-bottom:30px;">@ViewData["Title"]</h1>
+
+<div class="container">
+    @* 新增 Title 筛选查找表单 *@
+
+    <a asp-page="Create" class="btn btn-outline-primary" style="float:left;">Create New</a>
+    <form asp-page="/Courses/Courses" method="get">
+        <div class="form-actions no-color" style="float:right;">
+            <p>
+                CourseName:
+                <input type="text" name="SearchString" value="" style="margin-right:10px" />
+                <input type="submit" value="Search" class="btn btn-outline-primary" /> |
+                <a asp-page="/Courses/Courses" class="btn btn-outline-primary">Back</a>
+            </p>
+        </div>
+    </form>
+
+    <table class="table  text-center">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Courses[0].CourseId)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Courses[0].CourseName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Courses[0].CourseDescription)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Courses[0].Credits)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Courses[0].InstructorId)
+                </th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @* 新增 Title 筛选查找表单 *@
+            @foreach (var item in Model.Courses)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseId)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseDescription)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Credits)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.InstructorId)
+                    </td>
+                    <td>
+                        <a asp-page="/Courses/Edit" asp-route-id="@item.CourseId">Edit</a>
+                        <a asp-page="/Courses/Details" asp-route-id="@item.CourseId">Details</a>
+                        <a asp-page="/Courses/Delete" asp-route-id="@item.CourseId">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>
+
+<div class="text-center">
+    @{
+        var prevDisabled = !Model.Courses.HasPreviousPage ? "disabled" : "";
+        var nextDisabled = !Model.Courses.HasNextPage ? "disabled" : "";
+    }
+    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.Courses.PageIndex - 1)"
+        class="btn btn-outline-primary @prevDisabled">
+        Previous
+    </a>
+    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.Courses.PageIndex + 1)"
+        class="btn btn-outline-primary @nextDisabled">
+        Next
+    </a>
+</div>

@@ -1,0 +1,118 @@
+@page
+@model COMP3920_G3_Project10.Pages.About_Us
+@{
+    ViewData["Title"] = "About_Us";
+}
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link href="wwwroot\lib\bootstrap\dist\css\bootstrap.min.css" rel="stylesheet">
+    <style>
+        .container-custom {
+            width: 100%;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        .block-title {
+            margin-bottom: 1rem;
+            padding: 0.75rem;
+            color: white;
+            border-radius: 4px;
+        }
+        .team-list li {
+            margin-bottom: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-custom">
+        <h2 class="text-center text-primary mb-5 mt-3">CMOP3920-G3</h2>
+
+        <!-- 外层row保持原间距，无需额外拉伸类 -->
+        <div class="row g-4">
+            <!-- 给列添加d-flex，让列成为Flex容器（子元素卡片可被拉伸） -->
+            <div class="col-md-6 d-flex">
+                <!-- 给卡片添加flex-fill，强制卡片填充父列（col-md-6）的高度 -->
+                <div class="card shadow-sm mb-4 flex-fill">
+                    <div class="card-body">
+                        <h3 class="block-title bg-primary">British Columbia Institute of Technology (BCIT)</h3>
+                        <p class="text-muted">
+                            <strong>学校简介</strong><br>
+                            BCIT是加拿大BC省顶尖公立理工学府，坐落温哥华，设五大校区，涵盖300+专业，吸引全球100多国学子，96%毕业生6个月内就业，校友网络超20万人。<br><br>
+                            <strong>办学特色</strong><br>
+                            以实践导向为核心，推行全真项目实训与带薪实习(Co-op)模式，配备行业顶配设施，由资深教授与企业顾问授课，课程紧贴职场需求，实现“毕业即上岗”。<br><br>
+                            <strong>优势专业</strong><br>
+                            王牌专业涵盖飞机维修、计算机、网络安全、护理、工程及数据分析等，聚焦应用技能培养，部分专业供不应求，毕业生就业起薪位居行业前列。<br><br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧第一行 -->
+            <div class="col-md-6 d-flex">
+                <div class="card shadow-sm mb-4 flex-fill">
+                    <div class="card-body">
+                        <h3 class="block-title bg-success">东莞职业技术学院(Dongguan Polytechnic)</h3>
+                        <p class="text-muted">
+                            <strong>办学历史</strong><br>
+                            2009年建校，是东莞唯一公立高职，秉持“服务学生成长、支撑东莞制造”理念，2019年入选国家“双高计划”，实现从省示范到国家第一方阵的跨越。<br><br>
+                            <strong>校园规模</strong><br>
+                            坐拥松山湖、大岭山、道滘3个校区，总占地75.09万平方米，校舍面积54.02万平方米，全日制在校生1.2万余人，成人学历教育生超5400名。<br><br>
+                            <strong>重点专业</strong><br>
+                            设有54个专业，含1个国家级高水平专业群、7个省级高水平专业群，电子信息工程技术、机械制造与自动化等6个省级重点品牌专业实力突出。<br><br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 左侧第二行 -->
+            <div class="col-md-6 d-flex">
+                <div class="card shadow-sm mb-4 flex-fill">
+                    <div class="card-body">
+                        <h3 class="block-title bg-info">中加合作教学项目详情</h3>
+                        <p class="text-muted">
+                            <strong>项目合作背景</strong><br>
+                            与加拿大BCIT联合创办，2017年获省教育厅批准、国家备案，聚焦计算机应用技术专业，纳入国家普通高等教育招生计划。<br><br>
+                            <strong>培养目标</strong><br>
+                            融合中加教育优势，培养具备扎实计算机专业技能、双语沟通能力与国际视野，适配跨境产业需求的复合型高素质技术技能人才。<br><br>
+                            <strong>毕业认证</strong><br>
+                            完成三年学业且成绩合格，可获东莞职院专科毕业证+BCIT计算机应用技术文凭，双证国家认可、含金量高。<br><br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧第二行 -->
+            <div class="col-md-6 d-flex">
+                <div class="card shadow-sm mb-4 flex-fill">
+                    <div class="card-body">
+                        <h3 class="block-title bg-dark">团队成员介绍</h3>
+                        <ul class="list-unstyled team-list">
+                            <li>
+                                <strong>梁晓茗：</strong><br>
+                                凭借精湛的编程技巧，专注于通过精妙的代码行提升页面视觉吸引力。<br><br>
+                            </li>
+                            <li>
+                                <strong>黄文莎：</strong><br>
+                                为编码过程提供细致入微的帮助，达成完善的软件开发。<br><br>
+                            </li>
+                            <li>
+                                <strong>黄俊杰：</strong><br>
+                                精心打造页面布局，采用恰当的配色方案增强整体美观。<br><br>
+                            </li>
+                            <li>
+                                <strong>高亮：</strong><br>
+                                辅助成员完成页面设计排版，完成代码后查漏补缺。
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

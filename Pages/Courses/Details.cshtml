@@ -1,0 +1,48 @@
+@page
+@model COMP3920_G3_Project10.Pages.Courses.DetailsModel
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1> Course | <span style="font-size: 30px; font-weight: 300; color: #666666;">@ViewData["Title"]</span></h1>
+
+<hr />
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Course.CourseId)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Course.CourseId)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Course.CourseName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Course.CourseName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Course.CourseDescription)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Course.CourseDescription)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Course.Credits)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Course.Credits)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Course.InstructorId)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Course.InstructorId)
+        </dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-page="/Courses/Edit" asp-route-id="@Model.Course.CourseId" class="btn btn-outline-primary">Edit</a> |
+    <a asp-page="/Courses/Courses" class="btn btn-outline-primary">Back</a>
+</div>

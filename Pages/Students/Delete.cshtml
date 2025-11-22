@@ -1,0 +1,63 @@
+@page
+@model COMP3920_G3_Project10.Pages.Students.DeleteModel
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1> Students | <span style="font-size: 30px; font-weight: 300; color: #666666;">@ViewData["Title"]</span></h1>
+
+<h3 style="color:red">Are you sure you want to delete this?</h3>
+
+<hr />
+<div>
+    <dl class="row justify-content-center">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Student.StudentId)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.StudentId)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Student.LastName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.LastName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Student.FirstName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.FirstName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Student.Address)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.Address)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Student.City)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.City)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayFor(model => model.Student.Phone)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.Phone)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayFor(model => model.Student.Email)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Student.Email)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input asp-for="Student.StudentId" type="hidden" />
+        <input type="submit" value="Delete" class="btn btn-outline-danger" />
+        <a asp-page="/Students/Students" class="btn btn-outline-primary">Back</a>
+    </form>
+</div>

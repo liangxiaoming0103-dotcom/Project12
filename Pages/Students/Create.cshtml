@@ -1,0 +1,55 @@
+@page
+@model COMP3920_G3_Project10.Pages.Students.CreateModel
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1> Students | <span style="font-size: 30px; font-weight: 300; color: #666666;">@ViewData["Title"]</span></h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Student.StudentId" class="control-label"></label>
+                <input asp-for="Student.StudentId" class="form-control" />
+                <span asp-validation-for="Student.StudentId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.LastName" class="control-label"></label>
+                <input asp-for="Student.LastName" class="form-control" />
+                <span asp-validation-for="Student.LastName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.FirstName" class="control-label"></label>
+                <input asp-for="Student.FirstName" class="form-control" />
+                <span asp-validation-for="Student.FirstName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.Address" class="control-label"></label>
+                <input asp-for="Student.Address" class="form-control" />
+                <span asp-validation-for="Student.Address" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.City" class="control-label"></label>
+                <input asp-for="Student.City" class="form-control" />
+                <span asp-validation-for="Student.City" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.Phone" class="control-label"></label>
+                <input asp-for="Student.Phone" class="form-control" />
+                <span asp-validation-for="Student.Phone" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Student.Email" class="control-label"></label>
+                <input asp-for="Student.Email" class="form-control" />
+                <span asp-validation-for="Student.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="margin-top:10px">
+                <input type="submit" value="Create" class="btn btn-primary" style="margin-right:5px;" />|
+                <a asp-page="/Students/Students" class="btn btn-outline-primary">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
