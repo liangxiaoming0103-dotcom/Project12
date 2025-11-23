@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "bKJ5Ftm35CLxLdmgwhRHyzfdrxscQwGkxk1eZPRV1sQ=",
+  "Hash": "sW9tC8i6NRhuuq3QCvezTEty4h6KjIdSRyt9c5DPzu8=",
   "Source": "COMP3920_G3_Project10",
   "BasePath": "_content/COMP3920_G3_Project10",
   "Mode": "Default",
@@ -8,19 +8,19 @@
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [
     {
-      "Name": "COMP3920_G3_Project10/wwwroot",
+      "Name": "COMP3920_G3_Project10\\wwwroot",
       "Source": "COMP3920_G3_Project10",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/bundle/COMP3920_G3_Project10.styles.css",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\bundle\\COMP3920_G3_Project10.styles.css",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Computed",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/bundle/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "COMP3920_G3_Project10.styles.css",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/bundle/COMP3920_G3_Project10.styles.css"
+      "OriginalItemSpec": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\bundle\\COMP3920_G3_Project10.styles.css"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/projectbundle/COMP3920_G3_Project10.bundle.scp.css",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\COMP3920_G3_Project10.bundle.scp.css",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Computed",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/projectbundle/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "COMP3920_G3_Project10.bundle.scp.css",
       "AssetKind": "All",
@@ -52,13 +52,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/Debug/net8.0/scopedcss/projectbundle/COMP3920_G3_Project10.bundle.scp.css"
+      "OriginalItemSpec": "D:\\vscode\\Microsoft VS Code\\project11\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\COMP3920_G3_Project10.bundle.scp.css"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/css/site.css",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\css\\site.css",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -71,13 +71,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/css/site.css"
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/favicon.ico",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\favicon.ico",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -90,13 +90,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/favicon.ico"
+      "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/img/logo.jpg",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\img\\logo.jpg",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "img/logo.jpg",
       "AssetKind": "All",
@@ -109,13 +109,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/logo.jpg"
+      "OriginalItemSpec": "wwwroot\\img\\logo.jpg"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/js/site.js",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\js\\site.js",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -128,13 +128,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/js/site.js"
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/bootstrap/LICENSE",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -147,13 +147,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/bootstrap/LICENSE"
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -166,13 +166,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -185,13 +185,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
@@ -204,13 +204,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt"
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/jquery-validation/LICENSE.md",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -223,13 +223,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/jquery-validation/LICENSE.md"
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/lib/jquery/LICENSE.txt",
+      "Identity": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "COMP3920_G3_Project10",
       "SourceType": "Discovered",
-      "ContentRoot": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/wwwroot/",
+      "ContentRoot": "D:\\vscode\\Microsoft VS Code\\project11\\wwwroot\\",
       "BasePath": "_content/COMP3920_G3_Project10",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -242,7 +242,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
+      "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     }
   ]
 }
