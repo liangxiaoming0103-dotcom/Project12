@@ -1,0 +1,85 @@
+@page
+@model COMP3920_G3_Project10.Pages.CourseInstModel
+@{
+    ViewData["Title"] = "Courses and Instructors";
+}
+
+<h1 class="text-center" style="margin-bottom:30px;">@ViewData["Title"]</h1>
+
+<div class="container">
+    <form asp-page="/CourseInst" method="get">
+        <div class="form-actions no-color" style="float:right;">
+            <p>
+                CourseName:
+                <input type="text" name="SearchString" value="@Model.CurrentFilter" style="margin-right:10px" />
+                <input type="submit" value="Search" class="btn btn-outline-primary" /> |
+                <a asp-page="/CourseInst" class="btn btn-outline-primary">Back</a>
+            </p>
+        </div>
+    </form>
+
+    <table class="table text-center">
+        <thead>
+            <tr>
+                <th>
+                    Course ID
+                </th>
+                <th>
+                    Course Name
+                </th>
+                <th>
+                    Credits
+                </th>
+                <th>
+                    Instructor ID
+                </th>
+                <th>
+                    First Name
+                </th>
+                <th>
+                    Email
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.CourseInstructors)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseId)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Credits)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.InstructorId)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.FirstName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Email)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="text-center">
+    @{
+        var prevDisabled = !Model.CourseInstructors.HasPreviousPage ? "disabled" : "";
+        var nextDisabled = !Model.CourseInstructors.HasNextPage ? "disabled" : "";
+    }
+    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex - 1)"
+        class="btn btn-outline-primary @prevDisabled">
+        Previous
+    </a>
+    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex + 1)"
+        class="btn btn-outline-primary @nextDisabled">
+        Next
+    </a>
+</div>
