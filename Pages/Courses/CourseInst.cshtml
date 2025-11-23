@@ -74,11 +74,11 @@
         var prevDisabled = !Model.CourseInstructors.HasPreviousPage ? "disabled" : "";
         var nextDisabled = !Model.CourseInstructors.HasNextPage ? "disabled" : "";
     }
-    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex - 1)"
+    <a asp-page="/Courses/CourseInst" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex - 1)"
         class="btn btn-outline-primary @prevDisabled">
         Previous
     </a>
-    <a asp-page="/Courses/Courses" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex + 1)"
+    <a asp-page="/Courses/CourseInst" asp-route-pageIndex="@(Model.CourseInstructors.PageIndex + 1)"
         class="btn btn-outline-primary @nextDisabled">
         Next
     </a>
