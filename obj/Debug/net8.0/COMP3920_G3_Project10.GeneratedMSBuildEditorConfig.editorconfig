@@ -30,6 +30,10 @@ build_property._RazorSourceGeneratorDebug =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXRfVXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/vscode/Microsoft VS Code/project11/Pages/Courses/CourseInst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VJbnN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/vscode/Microsoft VS Code/project11/Pages/Courses/Courses.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
@@ -76,6 +80,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Instructors.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcSW5zdHJ1Y3RvcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/InstSum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcSW5zdFN1bS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/vscode/Microsoft VS Code/project11/Pages/Privacy.cshtml]
