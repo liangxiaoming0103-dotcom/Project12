@@ -17,111 +17,113 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = COMP3920_G3_Project10
 build_property.RootNamespace = COMP3920_G3_Project10
-build_property.ProjectDir = D:\vscode\Microsoft VS Code\project11\
+build_property.ProjectDir = C:\Users\HP\COMP3920\Project11\project11\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\vscode\Microsoft VS Code\project11
+build_property.MSBuildProjectDirectory = C:\Users\HP\COMP3920\Project11\project11
 build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/About_Us.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/About_Us.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXRfVXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/CourseInst.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/CourseInst.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VJbnN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/Courses.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/Courses.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/Create.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/Delete.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/Details.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Courses/Edit.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Courses/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Error.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Index.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Create.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Delete.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Details.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Edit.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/Instructors.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/Instructors.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcSW5zdHJ1Y3RvcnMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Instructors/InstSum.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Instructors/InstSum.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcSW5zdFN1bS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Privacy.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Students/Create.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Students/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Students/Delete.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Students/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Students/Details.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Students/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Students/Edit.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Students/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Students/Students.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Students/Students.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcU3R1ZGVudHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/_ViewImports.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/_ViewStart.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/vscode/Microsoft VS Code/project11/Pages/Shared/_Layout.cshtml]
+[C:/Users/HP/COMP3920/Project11/project11/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-iaoynffh4q
