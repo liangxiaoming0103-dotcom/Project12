@@ -16,6 +16,12 @@ namespace COMP3920_G3_Project10.Pages
         public CourseInstModel(COMP3920_G3_Project10.Models.Project10Context context)
         {
             _context = context;
+            // 在构造函数中初始化所有字符串属性
+            CurrentSort = string.Empty;
+            CurrentFilter = string.Empty;
+            CourseIdSort = string.Empty;
+            CourseNameSort = string.Empty;
+            FirstNameSort = string.Empty;
         }
 
         public string CurrentSort { get; set; }
