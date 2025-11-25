@@ -74,11 +74,11 @@ namespace COMP3920_G3_Project10.Pages
                     }
                     break;
                 default:
-                    coursesIQ = coursesIQ.OrderBy(m => m.CourseId);
+                    coursesIQ = coursesIQ.OrderBy(m => m.CourseName);
                     break;
             }
 
-            var pageSize = 10;
+            var pageSize = 20;
 
             Courses = await PageList<Course>.CreateAsync(coursesIQ.AsNoTracking(), pageIndex ?? 1, pageSize);
             Courses = await PageList<Course>.CreateAsync(

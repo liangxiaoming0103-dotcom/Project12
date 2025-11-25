@@ -1,0 +1,61 @@
+@page
+@model COMP3920_G3_Project10.Pages.InstSumModel
+@{
+    ViewData["Title"] = "Instructor Summary";
+}
+
+<h1 class="text-center" style="margin-bottom:30px;">@ViewData["Title"]</h1>
+
+<div class="container">
+    <form asp-page="/InstSum" method="get">
+        <div class="form-actions no-color" style="float:right;">
+            <p>
+                First Name:
+                <input type="text" name="SearchString" value="@Model.CurrentFilter" style="margin-right:10px" />
+                <input type="submit" value="Search" class="btn btn-outline-primary" /> |
+                <a asp-page="/InstSum" class="btn btn-outline-primary">Back</a>
+            </p>
+        </div>
+    </form>
+
+    <table class="table text-center">
+        <thead>
+            <tr>
+                <th>
+                    First Name
+                </th>
+                <th>
+                    Courses Num
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.InstructorSummaries)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.FirstName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CoursesNum)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="text-center">
+    @{
+        var prevDisabled = !Model.InstructorSummaries.HasPreviousPage ? "disabled" : "";
+        var nextDisabled = !Model.InstructorSummaries.HasNextPage ? "disabled" : "";
+    }
+    <a asp-page="/Instructors/InstSum" asp-route-pageIndex="@(Model.InstructorSummaries.PageIndex - 1)"
+        class="btn btn-outline-primary @prevDisabled">
+        Previous
+    </a>
+    <a asp-page="/Instructors/InstSum" asp-route-pageIndex="@(Model.InstructorSummaries.PageIndex + 1)"
+        class="btn btn-outline-primary @nextDisabled">
+        Next
+    </a>
+</div>

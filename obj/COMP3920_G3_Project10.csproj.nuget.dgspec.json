@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj": {}
+    "C:\\Users\\HP\\COMP3920\\Project11\\project11\\COMP3920_G3_Project10.csproj": {}
   },
   "projects": {
-    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj": {
+    "C:\\Users\\HP\\COMP3920\\Project11\\project11\\COMP3920_G3_Project10.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\COMP3920\\Project11\\project11\\COMP3920_G3_Project10.csproj",
         "projectName": "COMP3920_G3_Project10",
-        "projectPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj",
-        "packagesPath": "/Users/minnie/.nuget/packages/",
-        "outputPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/",
+        "projectPath": "C:\\Users\\HP\\COMP3920\\Project11\\project11\\COMP3920_G3_Project10.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\HP\\COMP3920\\Project11\\project11\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/minnie/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -37,7 +43,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -91,7 +98,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.415/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

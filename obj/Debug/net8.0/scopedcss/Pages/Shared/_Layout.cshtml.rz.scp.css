@@ -1,45 +1,45 @@
 /* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand[b-wzul5bhewv] {
+a.navbar-brand[b-iaoynffh4q] {
   white-space: normal;
   text-align: center;
   word-break: break-all;
 }
 
-a[b-wzul5bhewv] {
+a[b-iaoynffh4q] {
   color: #0077cc;
 }
 
-.btn-primary[b-wzul5bhewv] {
+.btn-primary[b-iaoynffh4q] {
   color: #fff;
   background-color: #1b6ec2;
   border-color: #1861ac;
 }
 
-.nav-pills .nav-link.active[b-wzul5bhewv], .nav-pills .show > .nav-link[b-wzul5bhewv] {
+.nav-pills .nav-link.active[b-iaoynffh4q], .nav-pills .show > .nav-link[b-iaoynffh4q] {
   color: #fff;
   background-color: #1b6ec2;
   border-color: #1861ac;
 }
 
-.border-top[b-wzul5bhewv] {
+.border-top[b-iaoynffh4q] {
   border-top: 1px solid #e5e5e5;
 }
-.border-bottom[b-wzul5bhewv] {
+.border-bottom[b-iaoynffh4q] {
   border-bottom: 1px solid #e5e5e5;
 }
 
-.box-shadow[b-wzul5bhewv] {
+.box-shadow[b-iaoynffh4q] {
   box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
 }
 
-button.accept-policy[b-wzul5bhewv] {
+button.accept-policy[b-iaoynffh4q] {
   font-size: 1rem;
   line-height: inherit;
 }
 
-.footer[b-wzul5bhewv] {
+.footer[b-iaoynffh4q] {
   position: absolute;
   bottom: 0;
   width: 100%;

@@ -1,19 +1,11 @@
 is_global = true
 build_property.TargetFramework = net8.0
-build_property.TargetFramework = net8.0
-build_property.TargetPlatformMinVersion = 
 build_property.TargetPlatformMinVersion = 
 build_property.UsingMicrosoftNETSdkWeb = true
-build_property.UsingMicrosoftNETSdkWeb = true
-build_property.ProjectTypeGuids = 
 build_property.ProjectTypeGuids = 
 build_property.InvariantGlobalization = 
-build_property.InvariantGlobalization = 
-build_property.PlatformNeutralAssembly = 
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
-build_property.EnforceExtendedAnalyzerRules = 
-build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = COMP3920_G3_Project10
 build_property.RootNamespace = COMP3920_G3_Project10
@@ -28,6 +20,10 @@ build_property._RazorSourceGeneratorDebug =
 
 [/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/About_Us.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWJvdXRfVXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/Courses/CourseInst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ291cnNlcy9Db3Vyc2VJbnN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/Courses/Courses.cshtml]
@@ -76,6 +72,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/Instructors/Instructors.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5zdHJ1Y3RvcnMvSW5zdHJ1Y3RvcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/Instructors/InstSum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5zdHJ1Y3RvcnMvSW5zdFN1bS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/Pages/Privacy.cshtml]
