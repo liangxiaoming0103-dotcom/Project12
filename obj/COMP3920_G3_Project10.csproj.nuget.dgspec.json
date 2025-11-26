@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj": {}
+    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab10/Project12/COMP3920_G3_Project10.csproj": {}
   },
   "projects": {
-    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj": {
+    "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab10/Project12/COMP3920_G3_Project10.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj",
+        "projectUniqueName": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab10/Project12/COMP3920_G3_Project10.csproj",
         "projectName": "COMP3920_G3_Project10",
-        "projectPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/COMP3920_G3_Project10.csproj",
+        "projectPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab10/Project12/COMP3920_G3_Project10.csproj",
         "packagesPath": "/Users/minnie/.nuget/packages/",
-        "outputPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab9/Project11/obj/",
+        "outputPath": "/Volumes/MHEURK/UNIVERSITY/STUDDDDDDY/TERM2/COMP3920/Lab10/Project12/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/minnie/.nuget/NuGet/NuGet.Config"
